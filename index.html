@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MindSpace | Student Wellness Hub</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                MindSpace
+
+            </div>
+            <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="resources.html">Resources</a></li>
+
+            <li><a href="contact.html">Contact Us</a></li>
+
+            <li><a href="about.html">About Us</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>
+
+                A Calm Space For <span>Student Wellness</span>
+
+            </h1>
+
+            <p>
+
+                MindSpace is a modern wellness platform designed to help students manage stress,
+                build healthy habits, improve focus, and maintain emotional wellbeing through
+                mindfulness and self-care practices.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="primary-btn">
+
+                    Explore Wellness
+
+                </button>
+
+                <button class="secondary-btn" onclick="generateQuote()">
+
+                    Daily Motivation
+
+                </button>
+
+            </div>
+
+        </div>
+        <div class="hero-image">
+
+    <img src="https://images.unsplash.com/photo-1528715471579-d1bcf0ba5e83?q=80&w=1400&auto=format&fit=crop" alt="Student Wellness">
+
+</div>
+
+    </section>
+
+    <!-- ================= STATS SECTION ================= -->
+
+    <section class="stats-section">
+
+        <div class="stat-card">
+
+            <h2>24/7</h2>
+
+            <p>Wellness Support</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>100+</h2>
+
+            <p>Mindfulness Tips</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>50K</h2>
+
+            <p>Student Community</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WELLNESS SECTION ================= -->
+
+    <section class="wellness-section" id="wellness">
+
+        <div class="section-title">
+
+            <h2>Wellness For Everyday Life</h2>
+
+            <p>
+
+                Small healthy routines can create a peaceful and balanced student lifestyle.
+
+            </p>
+
+        </div>
+
+        <div class="wellness-container">
+
+            <!-- CARD 1 -->
+
+            <div class="wellness-card">
+
+                <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Mindfulness</h3>
+
+                    <p>
+
+                        Practice breathing exercises and calming mindfulness techniques
+                        to reduce stress and anxiety.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="wellness-card">
+
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Healthy Habits</h3>
+
+                    <p>
+
+                        Build routines for proper sleep, hydration, and a healthier
+                        study-life balance.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="wellness-card">
+
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="card-content">
+
+                    <h3>Positive Lifestyle</h3>
+
+                    <p>
+
+                        Create healthy daily habits that improve emotional wellbeing
+                        and personal growth.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MOTIVATION SECTION ================= -->
+
+    <section class="motivation-section">
+
+        <div class="motivation-box">
+
+            <h2>Daily Motivation</h2>
+
+            <p id="quote">
+
+                Click the button to receive a motivational message.
+
+            </p>
+
+            <button onclick="generateQuote()">
+
+                Generate Quote
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= GALLERY SECTION ================= -->
+
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-title">
+
+            <h2>Wellness Gallery</h2>
+
+        </div>
+
+        <div class="gallery-container">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop">
+
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop">
+
+            <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?q=80&w=1200&auto=format&fit=crop">
+
+            <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?q=80&w=1200&auto=format&fit=crop">
+
+        </div>
+
+    </section>
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 MindSpace | Student Wellness Hub
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript File -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
